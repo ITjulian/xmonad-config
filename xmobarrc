@@ -1,0 +1,15 @@
+Config
+    { font = "xft:DejaVu Sans:size=10"
+    , additionalFonts = []
+    , border = NoBorder
+    , position = Top
+    , textOffset = 0
+    , commands =
+        [ Run Cpu ["-t", "CPU: %"] 10
+        , Run Memory ["-t", "RAM: %"] 10
+        , Run Date "%H:%M" "date" 10
+        ]
+    , sepChar = "%"
+    , alignSep = "}{"
+    , template = "%cpu% | %memory% }{ %date%"
+    }
